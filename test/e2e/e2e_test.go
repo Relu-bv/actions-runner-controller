@@ -36,8 +36,8 @@ var (
 
 	testResultCMNamePrefix = "test-result-"
 
-	RunnerVersion               = "2.336.0"
-	RunnerContainerHooksVersion = "0.8.1"
+	RunnerVersion               = "2.339.1"
+	RunnerContainerHooksVersion = "0.9.1"
 )
 
 // If you're willing to run this test via VS Code "run test" or "debug test",
